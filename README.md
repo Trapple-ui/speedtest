@@ -1,5 +1,3 @@
-Вот README на русском:
-
 ```markdown
 # speedtest
 
